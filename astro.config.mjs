@@ -3,8 +3,7 @@ import { readFileSync } from 'node:fs';
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 
-const site = 'https://arithmandar.github.io';
-const base = '/Atlas';
+const site = 'https://atlasmods.github.io';
 
 // Browsers cache favicons for a long time, so the address changes whenever the image does.
 const icon = readFileSync(new URL('./public/favicon.png', import.meta.url));
@@ -12,7 +11,6 @@ const iconVersion = createHash('md5').update(icon).digest('hex').slice(0, 8);
 
 export default defineConfig({
 	site,
-	base,
 	integrations: [
 		starlight({
 			title: { en: 'Atlas', 'zh-CN': 'Atlas 地图集', 'zh-TW': 'Atlas 地圖集' },
@@ -36,10 +34,10 @@ export default defineConfig({
 				{ icon: 'github', label: 'GitHub', href: 'https://github.com/arithmandar/Atlas' },
 				{ icon: 'patreon', label: 'Patreon', href: 'https://www.patreon.com/ArithonWoW' },
 			],
-			editLink: { baseUrl: 'https://github.com/arithmandar/Atlas/edit/main/site/' },
+			editLink: { baseUrl: 'https://github.com/AtlasMods/atlasmods.github.io/edit/main/' },
 			head: [
-				{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: `${base}/favicon.png?v=${iconVersion}` } },
-				{ tag: 'meta', attrs: { property: 'og:image', content: `${site}${base}/og.jpg` } },
+				{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: `/favicon.png?v=${iconVersion}` } },
+				{ tag: 'meta', attrs: { property: 'og:image', content: `${site}/og.jpg` } },
 			],
 			sidebar: ['getting-started', 'map-packs', 'using-atlas', 'troubleshooting', 'support', 'about'],
 			customCss: [
