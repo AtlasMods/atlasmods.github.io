@@ -3,8 +3,8 @@ title: Hilfe und Mitmachen
 description: "Melde Fehler, korrigiere Karten, hilf beim Übersetzen oder unterstütze Atlas."
 ---
 
-- **Etwas funktioniert nicht oder ist auf einer Karte falsch:** [Problem melden](https://github.com/arithmandar/Atlas/issues).
-- **Du hast eine Frage oder Idee:** [Diskussion starten](https://github.com/arithmandar/Atlas/discussions).
+- **Etwas funktioniert nicht oder ist auf einer Karte falsch:** [Problem melden](https://github.com/AtlasMods/Atlas/issues).
+- **Du hast eine Frage oder Idee:** [Diskussion starten](https://github.com/AtlasMods/Atlas/discussions).
 
 ## Was in eine Fehlermeldung gehört
 

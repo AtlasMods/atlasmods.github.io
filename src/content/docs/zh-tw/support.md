@@ -3,8 +3,8 @@ title: 支援與參與
 description: 回報問題、修正地圖、協助翻譯或贊助 Atlas。
 ---
 
-- **功能異常，或地圖有錯：**[回報問題](https://github.com/arithmandar/Atlas/issues)。
-- **有疑問或想法：**[發起討論](https://github.com/arithmandar/Atlas/discussions)。
+- **功能異常，或地圖有錯：**[回報問題](https://github.com/AtlasMods/Atlas/issues)。
+- **有疑問或想法：**[發起討論](https://github.com/AtlasMods/Atlas/discussions)。
 
 ## 回報問題時請附上
 

@@ -1,8 +1,8 @@
 # Atlas website
 
-Source of <https://atlasmods.github.io/>, the website for [Atlas](https://github.com/arithmandar/Atlas), a World of Warcraft addon with dungeon and raid maps.
+Source of <https://atlasmods.github.io/>, the website for [Atlas](https://github.com/AtlasMods/Atlas), a World of Warcraft addon with dungeon and raid maps.
 
-Report addon problems in the [Atlas repository](https://github.com/arithmandar/Atlas/issues).
+Report addon problems in the [Atlas repository](https://github.com/AtlasMods/Atlas/issues).
 
 ## Development
 

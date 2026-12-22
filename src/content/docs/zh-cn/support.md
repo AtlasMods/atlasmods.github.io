@@ -3,8 +3,8 @@ title: 支持与参与
 description: "反馈问题、修正地图、协助翻译或赞助 Atlas。"
 ---
 
-- **功能异常，或地图有错：**[反馈问题](https://github.com/arithmandar/Atlas/issues)。
-- **有疑问或想法：**[发起讨论](https://github.com/arithmandar/Atlas/discussions)。
+- **功能异常，或地图有错：**[反馈问题](https://github.com/AtlasMods/Atlas/issues)。
+- **有疑问或想法：**[发起讨论](https://github.com/AtlasMods/Atlas/discussions)。
 
 ## 反馈问题时请附上
 

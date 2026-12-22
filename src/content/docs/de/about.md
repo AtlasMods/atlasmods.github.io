@@ -13,4 +13,4 @@ Atlas wurde ursprünglich von Daniel Gilbert entwickelt. Heute pflegt es Arith H
 
 ## Lizenz
 
-Atlas ist freie Software unter der [GNU General Public License](https://github.com/arithmandar/Atlas/blob/main/LICENSE), Version 2 oder jeder späteren Version. Der [Quellcode](https://github.com/arithmandar/Atlas) liegt auf GitHub.
+Atlas ist freie Software unter der [GNU General Public License](https://github.com/AtlasMods/Atlas/blob/main/LICENSE), Version 2 oder jeder späteren Version. Der [Quellcode](https://github.com/AtlasMods/Atlas) liegt auf GitHub.

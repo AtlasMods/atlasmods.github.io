@@ -3,8 +3,8 @@ title: Suporte e colaboração
 description: "Relate um erro, corrija um mapa, ajude a traduzir ou apoie o Atlas."
 ---
 
-- **Algo não funciona ou há um erro em um mapa:** [relate o problema](https://github.com/arithmandar/Atlas/issues).
-- **Você tem uma dúvida ou ideia:** [inicie uma discussão](https://github.com/arithmandar/Atlas/discussions).
+- **Algo não funciona ou há um erro em um mapa:** [relate o problema](https://github.com/AtlasMods/Atlas/issues).
+- **Você tem uma dúvida ou ideia:** [inicie uma discussão](https://github.com/AtlasMods/Atlas/discussions).
 
 ## O que incluir ao relatar um erro
 

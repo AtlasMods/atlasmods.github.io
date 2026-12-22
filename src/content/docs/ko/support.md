@@ -3,8 +3,8 @@ title: 지원 및 참여
 description: "버그 신고, 지도 수정, 번역 참여, Atlas 후원."
 ---
 
-- **작동하지 않거나 지도가 틀렸다면:** [문제를 신고해 주세요](https://github.com/arithmandar/Atlas/issues).
-- **질문이나 아이디어가 있다면:** [토론을 시작해 주세요](https://github.com/arithmandar/Atlas/discussions).
+- **작동하지 않거나 지도가 틀렸다면:** [문제를 신고해 주세요](https://github.com/AtlasMods/Atlas/issues).
+- **질문이나 아이디어가 있다면:** [토론을 시작해 주세요](https://github.com/AtlasMods/Atlas/discussions).
 
 ## 버그 신고에 포함할 내용
 

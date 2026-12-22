@@ -3,8 +3,8 @@ title: Помощь и участие
 description: "Сообщите об ошибке, исправьте карту, помогите с переводом или поддержите Atlas."
 ---
 
-- **Что-то не работает или на карте ошибка:** [сообщите о проблеме](https://github.com/arithmandar/Atlas/issues).
-- **Есть вопрос или идея:** [начните обсуждение](https://github.com/arithmandar/Atlas/discussions).
+- **Что-то не работает или на карте ошибка:** [сообщите о проблеме](https://github.com/AtlasMods/Atlas/issues).
+- **Есть вопрос или идея:** [начните обсуждение](https://github.com/AtlasMods/Atlas/discussions).
 
 ## Что указать в сообщении об ошибке
 

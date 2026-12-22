@@ -3,8 +3,8 @@ title: Ayuda y colaboración
 description: "Informa de errores, corrige mapas, ayuda a traducir o apoya a Atlas."
 ---
 
-- **Algo no funciona o hay un error en un mapa:** [informa del problema](https://github.com/arithmandar/Atlas/issues).
-- **Tienes una pregunta o una idea:** [abre un debate](https://github.com/arithmandar/Atlas/discussions).
+- **Algo no funciona o hay un error en un mapa:** [informa del problema](https://github.com/AtlasMods/Atlas/issues).
+- **Tienes una pregunta o una idea:** [abre un debate](https://github.com/AtlasMods/Atlas/discussions).
 
 ## Qué incluir al informar de un error
 

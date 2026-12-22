@@ -3,8 +3,8 @@ title: Aide et contributions
 description: "Signaler un bug, corriger une carte, aider à traduire ou soutenir Atlas."
 ---
 
-- **Quelque chose ne fonctionne pas ou une carte contient une erreur :** [signalez le problème](https://github.com/arithmandar/Atlas/issues).
-- **Vous avez une question ou une idée :** [lancez une discussion](https://github.com/arithmandar/Atlas/discussions).
+- **Quelque chose ne fonctionne pas ou une carte contient une erreur :** [signalez le problème](https://github.com/AtlasMods/Atlas/issues).
+- **Vous avez une question ou une idée :** [lancez une discussion](https://github.com/AtlasMods/Atlas/discussions).
 
 ## Que mettre dans un rapport de bug
 

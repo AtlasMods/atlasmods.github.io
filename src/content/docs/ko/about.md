@@ -13,4 +13,4 @@ Atlas는 Daniel Gilbert가 처음 만들었으며, 현재는 Arith Hsu가 관리
 
 ## 라이선스
 
-Atlas는 [GNU 일반 공중 사용 허가서](https://github.com/arithmandar/Atlas/blob/main/LICENSE) 버전 2 또는 그 이후 버전을 따르는 자유 소프트웨어입니다. [소스 코드](https://github.com/arithmandar/Atlas)는 GitHub에 있습니다.
+Atlas는 [GNU 일반 공중 사용 허가서](https://github.com/AtlasMods/Atlas/blob/main/LICENSE) 버전 2 또는 그 이후 버전을 따르는 자유 소프트웨어입니다. [소스 코드](https://github.com/AtlasMods/Atlas)는 GitHub에 있습니다.

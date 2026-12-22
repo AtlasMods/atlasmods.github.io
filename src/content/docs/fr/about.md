@@ -13,4 +13,4 @@ Atlas a été créé par Daniel Gilbert. Il est aujourd’hui maintenu par Arith
 
 ## Licence
 
-Atlas est un logiciel libre sous [licence publique générale GNU](https://github.com/arithmandar/Atlas/blob/main/LICENSE), version 2 ou toute version ultérieure. Le [code source](https://github.com/arithmandar/Atlas) est sur GitHub.
+Atlas est un logiciel libre sous [licence publique générale GNU](https://github.com/AtlasMods/Atlas/blob/main/LICENSE), version 2 ou toute version ultérieure. Le [code source](https://github.com/AtlasMods/Atlas) est sur GitHub.
