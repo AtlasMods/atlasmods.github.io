@@ -3,8 +3,8 @@ title: Assistenza e contributi
 description: "Segnala un errore, correggi una mappa, aiuta a tradurre o sostieni Atlas."
 ---
 
-- **Qualcosa non funziona o una mappa contiene un errore:** [segnala il problema](https://github.com/arithmandar/Atlas/issues).
-- **Hai una domanda o un'idea:** [avvia una discussione](https://github.com/arithmandar/Atlas/discussions).
+- **Qualcosa non funziona o una mappa contiene un errore:** [segnala il problema](https://github.com/AtlasMods/Atlas/issues).
+- **Hai una domanda o un'idea:** [avvia una discussione](https://github.com/AtlasMods/Atlas/discussions).
 
 ## Cosa includere in una segnalazione
 

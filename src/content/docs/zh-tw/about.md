@@ -13,4 +13,4 @@ Atlas 最初由 Daniel Gilbert 創作，目前由 Arith Hsu 維護。
 
 ## 授權
 
-Atlas 是自由軟體，採用 [GNU 通用公眾授權條款](https://github.com/arithmandar/Atlas/blob/main/LICENSE)第 2 版或任何更新版本。[原始碼](https://github.com/arithmandar/Atlas)公開在 GitHub。
+Atlas 是自由軟體，採用 [GNU 通用公眾授權條款](https://github.com/AtlasMods/Atlas/blob/main/LICENSE)第 2 版或任何更新版本。[原始碼](https://github.com/AtlasMods/Atlas)公開在 GitHub。

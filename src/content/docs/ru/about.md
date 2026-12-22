@@ -13,4 +13,4 @@ Atlas создал Daniel Gilbert. Сейчас проект поддержив�
 
 ## Лицензия
 
-Atlas — свободное программное обеспечение под [лицензией GNU GPL](https://github.com/arithmandar/Atlas/blob/main/LICENSE) версии 2 или любой более поздней. [Исходный код](https://github.com/arithmandar/Atlas) опубликован на GitHub.
+Atlas — свободное программное обеспечение под [лицензией GNU GPL](https://github.com/AtlasMods/Atlas/blob/main/LICENSE) версии 2 или любой более поздней. [Исходный код](https://github.com/AtlasMods/Atlas) опубликован на GitHub.

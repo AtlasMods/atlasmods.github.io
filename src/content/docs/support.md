@@ -3,8 +3,8 @@ title: Support and contributing
 description: Report a bug, fix a map, help translate or support Atlas.
 ---
 
-- **Something is broken or wrong on a map:** [open an issue](https://github.com/arithmandar/Atlas/issues).
-- **You have a question or an idea:** [start a discussion](https://github.com/arithmandar/Atlas/discussions).
+- **Something is broken or wrong on a map:** [open an issue](https://github.com/AtlasMods/Atlas/issues).
+- **You have a question or an idea:** [start a discussion](https://github.com/AtlasMods/Atlas/discussions).
 
 ## What to include in a bug report
 

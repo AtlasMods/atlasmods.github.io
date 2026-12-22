@@ -31,7 +31,7 @@ export default defineConfig({
 				'zh-tw': { label: '繁體中文', lang: 'zh-TW' },
 			},
 			social: [
-				{ icon: 'github', label: 'GitHub', href: 'https://github.com/arithmandar/Atlas' },
+				{ icon: 'github', label: 'GitHub', href: 'https://github.com/AtlasMods/Atlas' },
 				{ icon: 'patreon', label: 'Patreon', href: 'https://www.patreon.com/ArithonWoW' },
 			],
 			editLink: { baseUrl: 'https://github.com/AtlasMods/atlasmods.github.io/edit/main/' },
