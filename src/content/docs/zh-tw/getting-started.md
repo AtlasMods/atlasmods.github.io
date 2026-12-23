@@ -25,7 +25,7 @@ World of Warcraft 資料夾裡，每個版本都有自己的資料夾：
 | WoW 版本 | 資料夾 |
 | --- | --- |
 | 正式服 | `_retail_` |
-| WoW Forever | `_forever_` |
+| 《魔獸世界：永恆》 | `_forever_` |
 | 《魔獸世界》經典版：經典時期、專家模式、探索賽季 | `_classic_era_` |
 | 《燃燒的遠征》週年紀念 | `_anniversary_` |
 | 《潘達利亞之謎》經典版 | `_classic_` |
