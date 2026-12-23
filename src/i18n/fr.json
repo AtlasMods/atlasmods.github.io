@@ -13,6 +13,41 @@
 	"plugins": "Autres cartes",
 	"versions": "Le même téléchargement d’Atlas convient à Retail, WoW Forever, Mists of Pandaria Classic, Burning Crusade Classic et Classic Era. Ce n’est pas le cas de tous les packs de cartes : vérifiez la version du jeu sur chaque page de téléchargement.",
 	"which": "M’aider à choisir",
+	"guide": {
+		"title": "Quels packs de cartes pour votre jeu ?",
+		"intro": "Vous ne savez pas à quel WoW vous jouez ? Ouvrez Battle.net, regardez le menu Version du jeu au-dessus du bouton Jouer, puis retrouvez cette version ici.",
+		"first": "Commencez par",
+		"then": "Ajoutez ensuite",
+		"folder": "Dossier",
+		"other": "Champs de bataille, Emplacements des donjons et Transport fonctionnent dans les cinq versions. Raids en extérieur fonctionne partout sauf dans WoW Forever, et Domaines de classe uniquement dans Retail.",
+		"versions": [
+			{
+				"name": "Retail",
+				"about": "Le jeu actuel, avec l’extension Midnight.",
+				"more": "Les anciennes extensions où vous allez encore. Tous les packs fonctionnent dans Retail."
+			},
+			{
+				"name": "WoW Forever",
+				"about": "Une nouvelle vision de l’Azeroth d’origine, jusqu’au niveau 60. Cette version est distincte des versions Classic.",
+				"more": ""
+			},
+			{
+				"name": "Classic Era",
+				"about": "Le jeu d’origine, jusqu’au niveau 60, avec Hardcore et la Saison de la découverte. Battle.net l’appelle World of Warcraft Classic.",
+				"more": ""
+			},
+			{
+				"name": "Burning Crusade Classic Anniversary",
+				"about": "Les royaumes anniversaire, désormais dans The Burning Crusade, jusqu’au niveau 70. On l’appelle souvent TBC.",
+				"more": ""
+			},
+			{
+				"name": "Mists of Pandaria Classic",
+				"about": "Les royaumes Classic qui ont avancé d’une extension à l’autre, jusqu’au niveau 90. On l’appelle souvent MoP, ou simplement Classic.",
+				"more": ""
+			}
+		]
+	},
 	"gallery": "Plus proche de la photo satellite que du croquis",
 	"galleryText": "De nombreuses cartes d’Atlas sont créées à partir des images de la minicarte du jeu. Les salles et les couloirs ressemblent donc à ce que vous voyez en les parcourant.",
 	"giveTitle": "Soutenir Atlas",

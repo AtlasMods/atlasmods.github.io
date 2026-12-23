@@ -20,6 +20,18 @@ Atlas 是地图浏览器，本身不包含地图。因此至少要安装两样�
 
 把插件文件夹解压到你所玩版本的 `Interface/AddOns` 里。
 
+World of Warcraft 文件夹里，每个版本都有自己的文件夹：
+
+| WoW 版本 | 文件夹 |
+| --- | --- |
+| 正式服 | `_retail_` |
+| WoW Forever | `_forever_` |
+| 经典旧世（Classic Era） | `_classic_era_` |
+| 燃烧的远征怀旧服（周年服务器） | `_anniversary_` |
+| 熊猫人之谜怀旧服 | `_classic_` |
+
+请留意 `_classic_`：它是熊猫人之谜怀旧服的文件夹。等级上限 60 的最初版本在 `_classic_era_`。
+
 每个插件文件夹都要直接放在 `AddOns` 下，里面要有对应的 `.toc` 文件。如果解压时多了一层文件夹，请把插件文件夹移出来。
 
 从很旧的版本升级时，请删除不再使用的 Atlas 文件夹。

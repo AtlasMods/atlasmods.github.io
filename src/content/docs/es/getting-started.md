@@ -20,6 +20,18 @@ Por ejemplo, para ver las mazmorras de Burning Crusade, instala **Atlas** y **At
 
 Extrae las carpetas del addon en `Interface/AddOns`, dentro del cliente de WoW que uses.
 
+Dentro de tu carpeta de World of Warcraft, cada versión tiene la suya:
+
+| Versión de WoW | Carpeta |
+| --- | --- |
+| Retail | `_retail_` |
+| WoW Forever | `_forever_` |
+| Classic Era | `_classic_era_` |
+| Burning Crusade Classic Anniversary | `_anniversary_` |
+| Mists of Pandaria Classic | `_classic_` |
+
+Cuidado con `_classic_`: contiene Mists of Pandaria Classic. El juego original de nivel 60 está en `_classic_era_`.
+
 Cada carpeta debe estar directamente dentro de `AddOns` y contener su archivo `.toc`. Si tu programa ZIP creó una carpeta de más, saca de ella la carpeta del addon.
 
 Si actualizas desde una versión muy antigua, elimina las carpetas de Atlas que ya no uses.

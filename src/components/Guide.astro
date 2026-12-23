@@ -1,0 +1,33 @@
+---
+import { getStrings } from '../data';
+
+const { t, versions } = getStrings(Astro.locals.starlightRoute.locale);
+---
+
+<div class="guide not-content">
+	<p>{t.guide.intro}</p>
+	<ul>
+		{versions.map((v) => (
+			<li>
+				<div>
+					<h3>{v.name}</h3>
+					<p>{v.about}</p>
+					<p class="folder">{t.guide.folder} <code>{v.folder}</code></p>
+				</div>
+				<dl>
+					<div>
+						<dt>{t.guide.first}</dt>
+						<dd class="first"><a href={v.first.href}>{v.first.name}</a></dd>
+					</div>
+					{(v.more || v.then.length > 0) && (
+						<div>
+							<dt>{t.guide.then}</dt>
+							{v.more ? <dd>{v.more}</dd> : v.then.map((p) => <dd><a href={p.href}>{p.name}</a></dd>)}
+						</div>
+					)}
+				</dl>
+			</li>
+		))}
+	</ul>
+	<p>{t.guide.other}</p>
+</div>

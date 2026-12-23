@@ -13,6 +13,41 @@
 	"plugins": "Other maps",
 	"versions": "The same Atlas download covers Retail, WoW Forever, Mists of Pandaria Classic, Burning Crusade Classic and Classic Era. Map packs differ, so check the game version on each download page.",
 	"which": "Help me choose",
+	"guide": {
+		"title": "Which map packs fit your game?",
+		"intro": "Not sure which WoW you play? Open Battle.net and check the Game Version menu above the Play button, then find that version here.",
+		"first": "Start with",
+		"then": "Then add",
+		"folder": "Folder",
+		"other": "Battlegrounds, Dungeon Locations and Transportation work in all five versions. Outdoor Raids works in all of them except WoW Forever. Class Order Halls is for Retail only.",
+		"versions": [
+			{
+				"name": "Retail",
+				"about": "The current game, now in the Midnight expansion.",
+				"more": "Any older expansion you still visit. Every pack works in Retail."
+			},
+			{
+				"name": "WoW Forever",
+				"about": "A reimagined original Azeroth, up to level 60. It is separate from the Classic versions.",
+				"more": ""
+			},
+			{
+				"name": "Classic Era",
+				"about": "The original game, up to level 60, including Hardcore and Season of Discovery. Battle.net calls it World of Warcraft Classic.",
+				"more": ""
+			},
+			{
+				"name": "Burning Crusade Classic Anniversary",
+				"about": "The Anniversary realms, now in The Burning Crusade, up to level 70. Players often call it TBC.",
+				"more": ""
+			},
+			{
+				"name": "Mists of Pandaria Classic",
+				"about": "The Classic realms that have moved on one expansion at a time, up to level 90. Players may call it MoP or simply Classic.",
+				"more": ""
+			}
+		]
+	},
 	"gallery": "Closer to a satellite photo than a sketch",
 	"galleryText": "Many Atlas maps are built from the game’s own minimap imagery, so rooms and corridors look the way they do when you walk through them.",
 	"giveTitle": "Support Atlas",

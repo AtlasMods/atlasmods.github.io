@@ -7,6 +7,20 @@ const slugs = {
 	plugins: ['atlas-classorderhalls', 'atlas-battlegrounds', 'atlas-dungeon-locations', 'atlas-outdoor-raids', 'atlas-transportation'],
 };
 
+/**
+ * Install folder and suggested map packs for each WoW version, in the same order as
+ * `guide.versions` in the i18n files. Packs are positions in `slugs.modules`; check them
+ * against the Interface line of each pack's TOC. When a Classic version moves to a new
+ * expansion, update this list and that text together.
+ */
+const suggested: { folder: string; first: number; then: number[] }[] = [
+	{ folder: '_retail_', first: 11, then: [] }, // Retail runs every pack; the text says so instead of listing them.
+	{ folder: '_forever_', first: 0, then: [] }, // WoW Forever
+	{ folder: '_classic_era_', first: 0, then: [] }, // Classic Era
+	{ folder: '_anniversary_', first: 1, then: [0] }, // Burning Crusade Classic Anniversary
+	{ folder: '_classic_', first: 4, then: [3, 2, 1, 0] }, // Mists of Pandaria Classic
+];
+
 /** Uldaman markers as [label, x, y], in pixels on the 512 x 512 map image. */
 const markers: [string, number, number][] = [
 	['A', 428, 377], ['B', 131, 364], ['1', 360, 471], ['2', 311, 327], ['3', 314, 376],
@@ -36,12 +50,19 @@ export function getStrings(locale: string | undefined) {
 			name: n[list][i],
 			note: list === 'plugins' ? t.pluginNotes[i] : undefined,
 		}));
+	const modules = packs('modules');
 	return {
 		t,
 		n,
 		root: `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${locale ? `${locale}/` : ''}`,
 		legend: markers.map(([id, x, y], i) => ({ id, x, y, name: n.legend[i] })),
-		modules: packs('modules'),
+		modules,
+		versions: suggested.map(({ folder, first, then }, i) => ({
+			...t.guide.versions[i],
+			folder,
+			first: modules[first],
+			then: then.map((m) => modules[m]),
+		})),
 		plugins: packs('plugins'),
 	};
 }

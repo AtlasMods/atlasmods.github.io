@@ -20,6 +20,18 @@ Atlas는 지도 뷰어이며 지도는 포함되어 있지 않습니다. 따라�
 
 플레이하는 WoW 클라이언트의 `Interface/AddOns`에 애드온 폴더를 압축 해제합니다.
 
+World of Warcraft 폴더 안에는 버전마다 별도의 폴더가 있습니다.
+
+| WoW 버전 | 폴더 |
+| --- | --- |
+| 리테일 | `_retail_` |
+| WoW Forever | `_forever_` |
+| Classic Era | `_classic_era_` |
+| 불타는 성전 클래식 (Anniversary) | `_anniversary_` |
+| 판다리아의 안개 클래식 | `_classic_` |
+
+`_classic_` 폴더에 주의하세요. 이 폴더는 판다리아의 안개 클래식용입니다. 최고 레벨 60의 오리지널 게임은 `_classic_era_`에 있습니다.
+
 각 애드온 폴더는 `AddOns` 바로 아래에 있어야 하고 해당 `.toc` 파일이 들어 있어야 합니다. 압축을 풀 때 폴더가 한 겹 더 생겼다면 애드온 폴더를 밖으로 옮기세요.
 
 아주 오래된 버전에서 업그레이드한다면 더 이상 쓰지 않는 Atlas 폴더를 삭제하세요.

@@ -13,6 +13,41 @@
 	"plugins": "Altre mappe",
 	"versions": "Lo stesso download di Atlas va bene per Retail, WoW Forever, Mists of Pandaria Classic, Burning Crusade Classic e Classic Era. Per i pacchetti di mappe non è sempre così: controlla la versione del gioco in ogni pagina di download.",
 	"which": "Aiutami a scegliere",
+	"guide": {
+		"title": "Quali pacchetti di mappe servono per il tuo gioco?",
+		"intro": "Non sai a quale WoW giochi? Apri Battle.net, guarda il menu della versione del gioco sopra il pulsante Gioca e cerca qui quella versione.",
+		"first": "Inizia con",
+		"then": "Poi aggiungi",
+		"folder": "Cartella",
+		"other": "Campi di battaglia, Ubicazioni delle spedizioni e Trasporti funzionano in tutte e cinque le versioni. Incursioni all'aperto funziona ovunque tranne che in WoW Forever, Enclavi di classe solo in Retail.",
+		"versions": [
+			{
+				"name": "Retail",
+				"about": "Il gioco attuale, ora con l'espansione Midnight.",
+				"more": "Le espansioni precedenti che visiti ancora. In Retail funzionano tutti i pacchetti."
+			},
+			{
+				"name": "WoW Forever",
+				"about": "Una nuova visione dell'Azeroth originale, fino al livello 60. È separato dalle versioni Classic.",
+				"more": ""
+			},
+			{
+				"name": "Classic Era",
+				"about": "Il gioco originale, fino al livello 60, con Hardcore e Season of Discovery inclusi. Su Battle.net si chiama World of Warcraft Classic.",
+				"more": ""
+			},
+			{
+				"name": "Burning Crusade Classic Anniversary",
+				"about": "I reami dell'anniversario, ora in The Burning Crusade, fino al livello 70. Spesso viene chiamato TBC.",
+				"more": ""
+			},
+			{
+				"name": "Mists of Pandaria Classic",
+				"about": "I reami Classic che sono passati da un'espansione all'altra, fino al livello 90. Spesso viene chiamato MoP o semplicemente Classic.",
+				"more": ""
+			}
+		]
+	},
 	"gallery": "Più foto satellitare che schizzo",
 	"galleryText": "Molte mappe di Atlas nascono dalle immagini della minimappa del gioco, quindi stanze e corridoi appaiono come li vedi quando li attraversi.",
 	"giveTitle": "Sostieni Atlas",

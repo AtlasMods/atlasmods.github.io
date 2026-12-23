@@ -20,6 +20,18 @@ Por exemplo, para ver as masmorras de Burning Crusade, instale **Atlas** e **Atl
 
 Extraia as pastas do addon em `Interface/AddOns`, no cliente do WoW que você joga.
 
+Dentro da pasta do World of Warcraft, cada versão tem a sua:
+
+| Versão do WoW | Pasta |
+| --- | --- |
+| Retail | `_retail_` |
+| WoW Forever | `_forever_` |
+| Classic Era | `_classic_era_` |
+| Burning Crusade Classic Anniversary | `_anniversary_` |
+| Mists of Pandaria Classic | `_classic_` |
+
+Atenção à pasta `_classic_`: ela contém Mists of Pandaria Classic. O jogo original, até o nível 60, fica em `_classic_era_`.
+
 Cada pasta precisa ficar diretamente dentro de `AddOns` e conter o arquivo `.toc`. Se o programa de ZIP criou uma pasta a mais, tire a pasta do addon de dentro dela.
 
 Ao atualizar de uma versão muito antiga, remova as pastas do Atlas que você não usa mais.
