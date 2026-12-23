@@ -20,6 +20,18 @@ For example, to browse Burning Crusade dungeons, install both **Atlas** and **At
 
 Extract the addon folders into `Interface/AddOns` for the WoW client you play.
 
+Inside your World of Warcraft folder, each version has its own folder:
+
+| WoW version | Folder |
+| --- | --- |
+| Retail | `_retail_` |
+| WoW Forever | `_forever_` |
+| Classic Era | `_classic_era_` |
+| Burning Crusade Classic Anniversary | `_anniversary_` |
+| Mists of Pandaria Classic | `_classic_` |
+
+Watch out for `_classic_`: it holds Mists of Pandaria Classic. The original level 60 game is in `_classic_era_`.
+
 Each addon folder must sit directly inside `AddOns` and contain its `.toc` file. If your ZIP program created an extra folder around it, move the addon folder out.
 
 When you upgrade from a much older version, remove Atlas folders you no longer use.

@@ -12,6 +12,7 @@ const { t, versions } = getStrings(Astro.locals.starlightRoute.locale);
 				<div>
 					<h3>{v.name}</h3>
 					<p>{v.about}</p>
+					<p class="folder">{t.guide.folder} <code>{v.folder}</code></p>
 				</div>
 				<dl>
 					<div>

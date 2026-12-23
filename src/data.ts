@@ -8,17 +8,17 @@ const slugs = {
 };
 
 /**
- * Map packs to suggest for each WoW version, as positions in `slugs.modules`, in the same
- * order as `guide.versions` in the i18n files. Check these against the Interface line of
- * each pack's TOC. When a Classic version moves to a new expansion, update this list and
- * that text together.
+ * Install folder and suggested map packs for each WoW version, in the same order as
+ * `guide.versions` in the i18n files. Packs are positions in `slugs.modules`; check them
+ * against the Interface line of each pack's TOC. When a Classic version moves to a new
+ * expansion, update this list and that text together.
  */
-const suggested: { first: number; then: number[] }[] = [
-	{ first: 11, then: [] }, // Retail runs every pack; the text says so instead of listing them.
-	{ first: 0, then: [] }, // WoW Forever
-	{ first: 0, then: [] }, // Classic Era
-	{ first: 1, then: [0] }, // Burning Crusade Classic Anniversary
-	{ first: 4, then: [3, 2, 1, 0] }, // Mists of Pandaria Classic
+const suggested: { folder: string; first: number; then: number[] }[] = [
+	{ folder: '_retail_', first: 11, then: [] }, // Retail runs every pack; the text says so instead of listing them.
+	{ folder: '_forever_', first: 0, then: [] }, // WoW Forever
+	{ folder: '_classic_era_', first: 0, then: [] }, // Classic Era
+	{ folder: '_anniversary_', first: 1, then: [0] }, // Burning Crusade Classic Anniversary
+	{ folder: '_classic_', first: 4, then: [3, 2, 1, 0] }, // Mists of Pandaria Classic
 ];
 
 /** Uldaman markers as [label, x, y], in pixels on the 512 x 512 map image. */
@@ -57,8 +57,9 @@ export function getStrings(locale: string | undefined) {
 		root: `${import.meta.env.BASE_URL.replace(/\/$/, '')}/${locale ? `${locale}/` : ''}`,
 		legend: markers.map(([id, x, y], i) => ({ id, x, y, name: n.legend[i] })),
 		modules,
-		versions: suggested.map(({ first, then }, i) => ({
+		versions: suggested.map(({ folder, first, then }, i) => ({
 			...t.guide.versions[i],
+			folder,
 			first: modules[first],
 			then: then.map((m) => modules[m]),
 		})),

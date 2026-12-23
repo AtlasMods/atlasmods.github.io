@@ -20,6 +20,18 @@ Par exemple, pour consulter les donjons de Burning Crusade, installez **Atlas** 
 
 Extrayez les dossiers de l’addon dans `Interface/AddOns`, dans le client WoW que vous utilisez.
 
+Dans votre dossier World of Warcraft, chaque version a son propre dossier :
+
+| Version de WoW | Dossier |
+| --- | --- |
+| Retail | `_retail_` |
+| WoW Forever | `_forever_` |
+| Classic Era | `_classic_era_` |
+| Burning Crusade Classic Anniversary | `_anniversary_` |
+| Mists of Pandaria Classic | `_classic_` |
+
+Attention à `_classic_` : il contient Mists of Pandaria Classic. Le jeu d’origine, limité au niveau 60, se trouve dans `_classic_era_`.
+
 Chaque dossier doit se trouver directement dans `AddOns` et contenir son fichier `.toc`. Si votre logiciel ZIP a créé un dossier supplémentaire, sortez-en le dossier de l’addon.
 
 Si vous mettez à jour une version très ancienne, supprimez les dossiers Atlas que vous n’utilisez plus.

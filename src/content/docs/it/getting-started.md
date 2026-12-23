@@ -20,6 +20,18 @@ Per esempio, per consultare le spedizioni di Burning Crusade, installa **Atlas**
 
 Estrai le cartelle dell'addon in `Interface/AddOns`, nel client di WoW che usi.
 
+Nella cartella di World of Warcraft, ogni versione ha la propria:
+
+| Versione di WoW | Cartella |
+| --- | --- |
+| Retail | `_retail_` |
+| WoW Forever | `_forever_` |
+| Classic Era | `_classic_era_` |
+| Burning Crusade Classic Anniversary | `_anniversary_` |
+| Mists of Pandaria Classic | `_classic_` |
+
+Attenzione a `_classic_`: contiene Mists of Pandaria Classic. Il gioco originale, fino al livello 60, è in `_classic_era_`.
+
 Ogni cartella deve trovarsi direttamente dentro `AddOns` e contenere il proprio file `.toc`. Se il programma ZIP ha creato una cartella in più, sposta fuori la cartella dell'addon.
 
 Se aggiorni da una versione molto vecchia, elimina le cartelle di Atlas che non usi più.

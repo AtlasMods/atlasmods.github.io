@@ -20,6 +20,18 @@ Für die Dungeons von Burning Crusade installierst du zum Beispiel **Atlas** und
 
 Entpacke die Addon-Ordner nach `Interface/AddOns` des WoW-Clients, den du spielst.
 
+In deinem World-of-Warcraft-Ordner hat jede Version einen eigenen Ordner:
+
+| WoW-Version | Ordner |
+| --- | --- |
+| Retail | `_retail_` |
+| WoW Forever | `_forever_` |
+| Classic Era | `_classic_era_` |
+| Burning Crusade Classic Anniversary | `_anniversary_` |
+| Mists of Pandaria Classic | `_classic_` |
+
+Achtung bei `_classic_`: Darin liegt Mists of Pandaria Classic. Das ursprüngliche Spiel bis Stufe 60 liegt in `_classic_era_`.
+
 Jeder Addon-Ordner muss direkt in `AddOns` liegen und seine `.toc`-Datei enthalten. Falls dein ZIP-Programm einen zusätzlichen Ordner angelegt hat, verschiebe den Addon-Ordner heraus.
 
 Wenn du von einer sehr alten Version kommst, entferne Atlas-Ordner, die du nicht mehr nutzt.

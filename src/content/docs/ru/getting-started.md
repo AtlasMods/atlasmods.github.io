@@ -20,6 +20,18 @@ Atlas — это средство просмотра карт, самих кар
 
 Распакуйте папки модификации в `Interface/AddOns` того клиента WoW, в который вы играете.
 
+В папке World of Warcraft у каждой версии есть своя папка:
+
+| Версия WoW | Папка |
+| --- | --- |
+| Retail | `_retail_` |
+| WoW Forever | `_forever_` |
+| Classic Era | `_classic_era_` |
+| Burning Crusade Classic Anniversary | `_anniversary_` |
+| Mists of Pandaria Classic | `_classic_` |
+
+Обратите внимание на `_classic_`: в ней находится Mists of Pandaria Classic. Изначальная игра до 60-го уровня — в `_classic_era_`.
+
 Каждая папка должна лежать прямо в `AddOns` и содержать свой файл `.toc`. Если при распаковке появилась лишняя папка, вынесите папку модификации из неё.
 
 При обновлении с очень старой версии удалите папки Atlas, которыми больше не пользуетесь.
