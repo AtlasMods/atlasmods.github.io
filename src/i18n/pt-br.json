@@ -13,6 +13,40 @@
 	"plugins": "Outros mapas",
 	"versions": "O mesmo download do Atlas serve para Retail, WoW Forever, Mists of Pandaria Classic, Burning Crusade Classic e Classic Era. Os pacotes de mapas variam, então confira a versão do jogo em cada página de download.",
 	"which": "Ajuda para escolher",
+	"guide": {
+		"title": "Quais pacotes de mapas servem para o seu jogo?",
+		"intro": "Não sabe qual WoW você joga? Abra o Battle.net, veja o menu de versão do jogo acima do botão Jogar e procure essa versão aqui.",
+		"first": "Comece com",
+		"then": "Depois adicione",
+		"other": "Campos de batalha, Localização de masmorras e Transporte funcionam nas cinco versões. Raides ao ar livre funciona em todas, menos no WoW Forever, e Sedes de classe só no Retail.",
+		"versions": [
+			{
+				"name": "Retail",
+				"about": "O jogo atual, agora na expansão Midnight.",
+				"more": "Qualquer expansão anterior que você ainda visite. Todos os pacotes funcionam no Retail."
+			},
+			{
+				"name": "WoW Forever",
+				"about": "Uma nova visão da Azeroth original, até o nível 60. É separado das versões Classic.",
+				"more": ""
+			},
+			{
+				"name": "Classic Era",
+				"about": "O jogo original, até o nível 60, incluindo Hardcore e Temporada da Descoberta. No Battle.net, ele se chama World of Warcraft Classic.",
+				"more": ""
+			},
+			{
+				"name": "Burning Crusade Classic Anniversary",
+				"about": "Os reinos de aniversário, agora em The Burning Crusade, até o nível 70. Muitos jogadores chamam de TBC.",
+				"more": ""
+			},
+			{
+				"name": "Mists of Pandaria Classic",
+				"about": "Os reinos Classic que avançaram de expansão em expansão, até o nível 90. Costuma ser chamado de MoP ou só de Classic.",
+				"more": ""
+			}
+		]
+	},
 	"gallery": "Mais foto de satélite do que esboço",
 	"galleryText": "Muitos mapas do Atlas são feitos com as imagens do minimapa do próprio jogo, por isso as salas e os corredores têm a mesma aparência de quando você passa por eles.",
 	"giveTitle": "Apoie o Atlas",

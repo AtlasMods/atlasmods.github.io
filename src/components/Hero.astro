@@ -5,6 +5,7 @@ import maraudon from '../assets/maps/maraudon.png';
 import karazhan from '../assets/maps/karazhan.png';
 import icecrown from '../assets/maps/icecrown-citadel.png';
 import flight from '../assets/maps/transportation.png';
+import Guide from './Guide.astro';
 import { ATLAS_URL, PATREON_URL, PAYPAL_URL, getStrings } from '../data';
 
 const { t, n, root, legend, modules, plugins } = getStrings(Astro.locals.starlightRoute.locale);
@@ -49,7 +50,7 @@ const shots = [maraudon, karazhan, icecrown, flight];
 			<h2 id="install">{phrases(t.twoTitle).map((s) => <span class="phrase">{s}</span>)}</h2>
 			<p>{t.two}</p>
 			<p>{t.versions}</p>
-			<p><a href={`${root}map-packs/`}>{t.which}</a></p>
+			<p><a href="#choose">{t.which}</a></p>
 		</div>
 		<ol class="steps">
 			<li>
@@ -64,6 +65,11 @@ const shots = [maraudon, karazhan, icecrown, flight];
 				<p class="chips">{plugins.map((m) => <a href={m.href}>{m.name}</a>)}</p>
 			</li>
 		</ol>
+	</section>
+
+	<section class="choose" aria-labelledby="choose">
+		<h2 id="choose">{phrases(t.guide.title).map((s) => <span class="phrase">{s}</span>)}</h2>
+		<Guide />
 	</section>
 
 	<section class="gallery" aria-labelledby="gallery">

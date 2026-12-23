@@ -14,4 +14,4 @@ npm run dev
 npm run build
 ```
 
-Pages are in `src/content/docs`, with one folder per language and English at the top level. Home page text is in `src/i18n`. Every push to `main` publishes the site.
+Pages are in `src/content/docs`, with one folder per language and English at the top level. Home page text and the guide to map packs by WoW version are in `src/i18n`. The packs that guide suggests are set in `src/data.ts`. When a Classic version moves to a new expansion, update both. Every push to `main` publishes the site.

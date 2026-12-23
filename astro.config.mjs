@@ -14,6 +14,7 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: { en: 'Atlas', 'zh-CN': 'Atlas 地图集', 'zh-TW': 'Atlas 地圖集' },
+			logo: { src: './src/assets/logo.png', alt: '' },
 			description: 'Dungeon and raid maps for World of Warcraft, inside the game.',
 			favicon: `/favicon.png?v=${iconVersion}`,
 			defaultLocale: 'root',

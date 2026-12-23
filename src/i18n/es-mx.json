@@ -13,6 +13,40 @@
 	"plugins": "Otros mapas",
 	"versions": "La misma descarga de Atlas sirve para Retail, WoW Forever, Mists of Pandaria Classic, Burning Crusade Classic y Classic Era. Los paquetes de mapas varían, así que verifica la versión del juego en cada página de descarga.",
 	"which": "Ayúdame a elegir",
+	"guide": {
+		"title": "¿Qué paquetes de mapas van con tu juego?",
+		"intro": "¿No sabes a qué WoW juegas? Abre Battle.net, mira el menú de versión del juego que está encima del botón Jugar y busca esa versión aquí.",
+		"first": "Empieza con",
+		"then": "Después agrega",
+		"other": "Campos de batalla, Ubicaciones de mazmorras y Transporte funcionan en las cinco versiones. Bandas de mundo funciona en todas menos en WoW Forever, y Sedes de clase solo en Retail.",
+		"versions": [
+			{
+				"name": "Retail",
+				"about": "El juego actual, ahora en la expansión Midnight.",
+				"more": "Cualquier expansión anterior que sigas visitando. Todos los paquetes funcionan en Retail."
+			},
+			{
+				"name": "WoW Forever",
+				"about": "Una nueva visión del Azeroth original, hasta el nivel 60. Es independiente de las versiones Classic.",
+				"more": ""
+			},
+			{
+				"name": "Classic Era",
+				"about": "El juego original, hasta el nivel 60, con Hardcore y Temporada de Descubrimiento incluidos. En Battle.net se llama World of Warcraft Classic.",
+				"more": ""
+			},
+			{
+				"name": "Burning Crusade Classic Anniversary",
+				"about": "Los reinos de aniversario, ahora en The Burning Crusade, hasta el nivel 70. Muchos jugadores lo llaman TBC.",
+				"more": ""
+			},
+			{
+				"name": "Mists of Pandaria Classic",
+				"about": "Los reinos de Classic que han ido avanzando de expansión en expansión, hasta el nivel 90. Se le suele llamar MoP o simplemente Classic.",
+				"more": ""
+			}
+		]
+	},
 	"gallery": "Más foto de satélite que boceto",
 	"galleryText": "Muchos mapas de Atlas se crean con las imágenes del minimapa del propio juego, así que las salas y los pasillos se ven como cuando los recorres.",
 	"giveTitle": "Apoya a Atlas",
