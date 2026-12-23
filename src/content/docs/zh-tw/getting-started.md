@@ -26,11 +26,11 @@ World of Warcraft 資料夾裡，每個版本都有自己的資料夾：
 | --- | --- |
 | 正式服 | `_retail_` |
 | WoW Forever | `_forever_` |
-| 經典時期（Classic Era） | `_classic_era_` |
-| 燃燒的遠征經典版（週年伺服器） | `_anniversary_` |
-| 潘達利亞之謎經典版 | `_classic_` |
+| 《魔獸世界》經典版：經典時期、專家模式、探索賽季 | `_classic_era_` |
+| 《燃燒的遠征》週年紀念 | `_anniversary_` |
+| 《潘達利亞之謎》經典版 | `_classic_` |
 
-請留意 `_classic_`：它是潘達利亞之謎經典版的資料夾。等級上限 60 的最初版本在 `_classic_era_`。
+請留意 `_classic_`：它是《潘達利亞之謎》經典版的資料夾。等級上限 60 的《魔獸世界》經典版在 `_classic_era_`。
 
 每個插件資料夾都要直接放在 `AddOns` 底下，裡面要有對應的 `.toc` 檔。如果解壓縮時多包了一層資料夾，請把插件資料夾移出來。
 
